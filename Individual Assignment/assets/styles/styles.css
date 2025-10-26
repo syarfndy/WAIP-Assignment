@@ -1,0 +1,206 @@
+.photo-container {
+  background-color: #64b5f6;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 40px auto;
+  max-width: 1000px;
+  line-height: 1.5;
+}
+
+hr {
+  height: 3px;              
+  background-color: #ff4081; 
+  border: none;            
+}
+
+section {
+  background-color: #64b5f6;
+  padding: 1px 100px;
+}
+
+h1, h2 {
+  color: dark grey;
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #64b5f6;
+  gap: 25px;
+  font-size: 30px;
+  line-height: 65px;
+  padding: 20px 50px;
+  flex-wrap: wrap; 
+  text-align: center;
+}
+
+
+#image1 {
+  width: 150px;
+  height: 200px;
+}
+
+#about_Me p {
+  text-align: justify;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  border-color: black;
+}
+
+table th {
+  padding: 10px;
+  text-align: center;
+}
+
+table td {
+  padding: 10px;
+  text-align: left;
+}
+
+.column3 {
+  padding: 10px;
+  text-align: center;
+}
+
+/* ===== BUTTON ===== */
+
+.btn-container {
+  text-align: center;
+  background-color: #64b5f6;
+  padding: 25px;
+}
+
+button {
+  background-color: #ff4081;
+  color: whitesmoke;
+  border: white;
+  padding: 10px 150px;
+  border-radius: 100px;
+}
+
+button:hover {
+  background-color: white;
+  color: black;
+}
+
+/* ===== LINKS ===== */
+a {
+  color: #ff4081;
+  text-decoration: none;
+}
+
+.nav-bar {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  background-color: #ff4081;
+  padding: 10px 0;
+  flex-wrap: wrap;
+}
+
+.nav-bar a {
+  color: whitesmoke;
+}
+
+nav {
+  background-color: #ff4081;   
+  padding: 1px 1px;
+}
+
+/* ===== DARK MODE BUTTON ===== */
+.dark-mode-container {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0;
+}
+
+.dark-mode-btn {
+  background-color: white;
+  color: #ff4081;
+  border: 2px solid #ff4081; 
+  padding: 12px 24px;
+  border-radius: 8px; 
+  font-weight: bold;
+  transition: all 0.3s ease;
+  width: 160px; 
+  height: 50px; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.dark-mode-btn:hover {
+  background-color: #ff4081;
+  color: white; 
+}
+
+/* ===== DARK MODE ===== */
+
+body.dark-mode {
+  background-color: #000; 
+  color: #fff;          
+}
+
+body.dark-mode section,
+body.dark-mode .photo-container,
+body.dark-mode .btn-container,
+body.dark-mode .header-container {
+  background-color: #000; 
+}
+
+body.dark-mode .nav-bar,
+body.dark-mode nav {
+  background-color: #000; 
+}
+
+body.dark-mode button {
+  background-color: #ff4081; 
+  color: #fff;
+}
+
+body.dark-mode button:hover {
+  background-color: #fff;
+  color: #000;
+}
+
+body.dark-mode a {
+  color: #ff4081;
+
+body.dark-mode h1,
+body.dark-mode h2 {
+  color: #fff; 
+}
+
+/* ===== Dark mode styles for the dark mode button =====*/
+body.dark-mode .dark-mode-btn {
+  background-color: #ff4081; 
+  color: white;
+  border: 2px solid white; 
+}
+
+body.dark-mode .dark-mode-btn:hover {
+  background-color: white; 
+  color: #ff4081; 
+}
+
+body.dark-mode table {
+  color: #fff;
+}
+
+body.dark-mode table th,
+body.dark-mode table td {
+  border-color: #fff;
+}
